@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Margaret Muvhundusi | Worldwide CV - Trainee BDO</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts: Montserrat (Entire Document) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #eef3f2;
+      font-family: 'Montserrat', sans-serif;
+      color: #1e2f32;
+      line-height: 1.5;
+      padding: 40px 24px;
+    }
+    .cv-wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    /* action bar (interactive buttons) */
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      background: white;
+      border-radius: 60px;
+      padding: 12px 24px;
+      margin-bottom: 28px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      font-family: 'Montserrat', sans-serif;
+      border: none;
+      background: #f0f7f4;
+      padding: 8px 18px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #1a5c5a;
+    }
+    .btn-primary {
+      background: #0b5e5c;
+      color: white;
+    }
+    .btn-primary:hover {
+      background: #0a4c4a;
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      background: white;
+      border: 1px solid #bdd9d4;
+    }
+    .btn-outline:hover {
+      background: #eefaf7;
+    }
+    .like-btn {
+      background: #fff0f0;
+      color: #c25a5a;
+    }
+    .like-btn i {
+      font-size: 1rem;
+    }
+    .cv-page {
+      background: #ffffff;
+      border-radius: 32px;
+      box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+      padding: 2rem 2.5rem;
+      transition: all 0.2s;
+    }
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+        margin: 0;
+      }
+      .action-bar, .comment-section, .global-footer, .btn-group, .like-area, .hire-section {
+        display: none !important;
+      }
+      .cv-page {
+        box-shadow: none;
+        padding: 0.2in;
+        max-width: 100%;
+        border-radius: 0;
+      }
+    }
+    /* CV inner styles - Montserrat all the way */
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      border-bottom: 3px solid #0b5e5c;
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.8rem;
+    }
+    .name-title h1 {
+      font-size: 2.6rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: #10403f;
+      margin-bottom: 0.25rem;
+    }
+    .badge-bdo {
+      background: #eef8f5;
+      color: #0b5e5c;
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: 40px;
+      display: inline-block;
+      margin-top: 6px;
+    }
+    .worldwide-badge {
+      margin-top: 8px;
+      font-size: 0.7rem;
+      color: #4b8b87;
+    }
+    .contact-info {
+      text-align: right;
+    }
+    .contact-info div {
+      font-size: 0.85rem;
+      margin-bottom: 5px;
+      color: #2f6b68;
+    }
+    .contact-info i {
+      width: 24px;
+      color: #1b7a76;
+    }
+    .metric-row {
+      background: #f6fbfa;
+      border-radius: 24px;
+      padding: 1rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 2rem;
+    }
+    .metric-item {
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .metric-item strong {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #0f6b67;
+      margin-right: 4px;
+    }
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1fr 2.1fr;
+      gap: 2rem;
+      margin-bottom: 1rem;
+    }
+    .sidebar-left {
+      background: #fefefe;
+    }
+    .section {
+      margin-bottom: 1.8rem;
+    }
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #165a58;
+      border-left: 4px solid #0b9c94;
+      padding-left: 12px;
+      margin-bottom: 1rem;
+    }
+    .skill-tag {
+      background: #eef3f1;
+      border-radius: 30px;
+      padding: 5px 12px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      display: inline-block;
+      margin: 0 5px 8px 0;
+      color: #165a58;
+    }
+    .language-item {
+      font-weight: 500;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+    }
+    hr.divider-light {
+      margin: 1rem 0;
+      border: 0;
+      height: 1px;
+      background: #d9e8e5;
+    }
+    .exp-item {
+      margin-bottom: 1.8rem;
+    }
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 0.4rem;
+    }
+    .exp-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: #0e4a48;
+    }
+    .exp-date {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #66918d;
+    }
+    .exp-company {
+      font-weight: 600;
+      color: #397874;
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+    }
+    .exp-list {
+      padding-left: 1.2rem;
+      list-style: none;
+    }
+    .exp-list li {
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 18px;
+    }
+    .exp-list li:before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #0b9c94;
+      font-weight: bold;
+    }
+    .education-block {
+      margin-bottom: 1rem;
+    }
+    .edu-title {
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+    .references-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+    .ref-card {
+      background: #f8fefb;
+      padding: 8px 12px;
+      border-radius: 18px;
+      font-size: 0.75rem;
+      border: 1px solid #d9ece8;
+      width: 100%;
+    }
+    @media (max-width: 780px) {
+      .cv-page {
+        padding: 1.5rem;
+      }
+      .two-columns {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+      .contact-info {
+        text-align: left;
+        margin-top: 10px;
+      }
+      .cv-header {
+        flex-direction: column;
+      }
+    }
+    .footer-note {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid #d0e3df;
+      font-size: 0.7rem;
+      text-align: center;
+      color: #5f8b87;
+    }
+    /* comment & like section */
+    .comment-section {
+      background: white;
+      border-radius: 28px;
+      margin-top: 28px;
+      padding: 1.5rem;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    .comment-title {
+      font-weight: 700;
+      margin-bottom: 1rem;
+      font-size: 1.2rem;
+      color: #10403f;
+    }
+    .comment-input-area {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .comment-input-area input {
+      flex: 1;
+      padding: 12px 16px;
+      border: 1px solid #cde0dc;
+      border-radius: 50px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.85rem;
+      outline: none;
+    }
+    .comment-input-area button {
+      background: #0b5e5c;
+      color: white;
+      border: none;
+      padding: 0 20px;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .comment-list {
+      max-height: 250px;
+      overflow-y: auto;
+    }
+    .single-comment {
+      background: #f9fefc;
+      padding: 8px 12px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+      font-size: 0.8rem;
+      border-left: 3px solid #0b9c94;
+    }
+    .hire-section {
+      background: white;
+      border-radius: 28px;
+      margin-top: 20px;
+      padding: 1.2rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .hire-links a {
+      margin: 0 8px;
+      background: #eef3f1;
+      padding: 6px 14px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #0b5e5c;
+    }
+    .global-footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.75rem;
+      color: #5d7e7a;
+    }
+  </style>
+</head>
+<body>
+<div class="cv-wrapper">
+  <!-- Interactive action bar -->
+  <div class="action-bar">
+    <div class="btn-group">
+      <button class="btn btn-primary" id="downloadPDFBtn"><i class="fas fa-download"></i> Download PDF (CV)</button>
+      <div class="like-area">
+        <button class="btn like-btn" id="likeButton"><i class="far fa-heart"></i> <span id="likeCount">187</span> Likes</button>
+      </div>
+    </div>
+    <div class="btn-group">
+      <span class="btn"><i class="fas fa-globe-americas"></i> 🌍 Worldwide CV</span>
+    </div>
+  </div>
+
+  <!-- MAIN CARD: CV DOCUMENT -->
+  <div class="cv-page" id="cvContent">
+    <!-- CV HEADER -->
+    <div class="cv-header">
+      <div class="name-title">
+        <h1>Margaret Muvhundusi</h1>
+        <div class="badge-bdo"><i class="fas fa-bullhorn"></i> Trainee Business Development Officer | Microfinance & Client Growth Specialist</div>
+        <div class="worldwide-badge"><i class="fas fa-globe"></i> Worldwide Curriculum Vitae | Open to global opportunities</div>
+      </div>
+      <div class="contact-info">
+        <div><i class="fas fa-envelope"></i> margaretmuvhundusi@gmail.com</div>
+        <div><i class="fas fa-phone-alt"></i> +263 78 140 899 (mobile)</div>
+        <div><i class="fas fa-map-marker-alt"></i> 49 Muchirahondo Crescent, Mbare, Harare, Zimbabwe</div>
+        <div><i class="fas fa-passport"></i> Zimbabwean | Clean criminal record | Good health</div>
+        <div><i class="fas fa-calendar-alt"></i> 22 October 1999 (26 years) | Single | Willing to travel</div>
+      </div>
+    </div>
+
+    <!-- KPI row -->
+    <div class="metric-row">
+      <div class="metric-item"><strong>35%</strong> loan book growth (YTD)</div>
+      <div class="metric-item"><strong>22%</strong> disbursement increase (8 months)</div>
+      <div class="metric-item"><strong>18%</strong> cross-sell revenue growth</div>
+      <div class="metric-item"><strong>PAR<30</strong> below 4%</div>
+      <div class="metric-item"><strong>20%</strong> write-off reduction</div>
+      <div class="metric-item"><strong>280+</strong> active clients managed</div>
+    </div>
+
+    <!-- TWO COLUMN LAYOUT -->
+    <div class="two-columns">
+      <!-- LEFT COLUMN -->
+      <div class="sidebar-left">
+        <div class="section">
+          <div class="section-title">Professional Summary</div>
+          <p style="font-size: 0.85rem; line-height: 1.45;">Diploma in Financial Engineering with 3+ years progressive microfinance & business development experience. Proven track record in <strong>client mobilization, loan & savings product promotion, client assessments, loan documentation, repayment follow-up, and daily reporting</strong>. Passionate about financial inclusion, target-driven, and ready to excel in a Trainee Business Development Officer role. Fluent in English, Shona, and Ndebele to serve diverse communities.</p>
+        </div>
+        <div class="section">
+          <div class="section-title">Core BDO Competencies</div>
+          <div>
+            <span class="skill-tag"><i class="fas fa-users"></i> Client sourcing</span>
+            <span class="skill-tag"><i class="fas fa-chart-line"></i> Loan & savings promotion</span>
+            <span class="skill-tag"><i class="fas fa-file-invoice"></i> Loan application prep</span>
+            <span class="skill-tag"><i class="fas fa-hand-holding-usd"></i> Repayment follow-up</span>
+            <span class="skill-tag"><i class="fas fa-chalkboard-user"></i> Financial literacy</span>
+            <span class="skill-tag"><i class="fas fa-clipboard-list"></i> Daily reporting</span>
+            <span class="skill-tag"><i class="fas fa-handshake"></i> Client relationship</span>
+            <span class="skill-tag"><i class="fas fa-chart-pie"></i> Portfolio risk</span>
+            <span class="skill-tag"><i class="fas fa-exchange-alt"></i> Cross-selling</span>
+            <span class="skill-tag"><i class="fas fa-search"></i> Business verification</span>
+          </div>
+        </div>
+        <div class="section">
+          <div class="section-title">Languages</div>
+          <div class="language-item"><i class="fas fa-comment-dots"></i> English – Fluent (written & spoken)</div>
+          <div class="language-item"><i class="fas fa-comment-dots"></i> Shona – Native / Fluent</div>
+          <div class="language-item"><i class="fas fa-comment-dots"></i> Ndebele – Good (conversational & reading)</div>
+        </div>
+        <div class="section">
+          <div class="section-title">Technical & Systems</div>
+          <div>
+            <span class="skill-tag">MS Excel (modelling, pivot)</span>
+            <span class="skill-tag">Loan Management Software</span>
+            <span class="skill-tag">CRM & Dashboards</span>
+            <span class="skill-tag">KYC & AML Compliance</span>
+            <span class="skill-tag">Regulatory Reporting (Zimbabwe MFI)</span>
+            <span class="skill-tag">Google Suite / Office 365</span>
+          </div>
+        </div>
+        <div class="section">
+          <div class="section-title">Field & Soft Skills</div>
+          <div>
+            <span class="skill-tag">Site visits & business verification</span>
+            <span class="skill-tag">Negotiation & conflict resolution</span>
+            <span class="skill-tag">Self-starter & target achiever</span>
+            <span class="skill-tag">Team collaboration & coaching</span>
+            <span class="skill-tag">Time management & pressure handling</span>
+            <span class="skill-tag">High integrity & ethical standards</span>
+          </div>
+        </div>
+        <div class="section">
+          <div class="section-title">Interests & Dev.</div>
+          <div style="font-size: 0.8rem;"><i class="fas fa-running"></i> Road running, soccer (former Vice-Captain) | <i class="fas fa-book"></i> Microfinance innovations, CFA Level 1 candidate | <i class="fas fa-users"></i> Church choir, debating society</div>
+        </div>
+        <hr class="divider-light">
+        <div class="section">
+          <div class="section-title">Availability</div>
+          <p style="font-size: 0.85rem;"><i class="fas fa-calendar-check"></i> Immediately available | Driver's license: None but fully willing to travel using public/assigned transport. Strong field mobility.</p>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: experience & education -->
+      <div>
+        <div class="section">
+          <div class="section-title">Professional Experience (Microfinance & Business Development)</div>
+          <div class="exp-item">
+            <div class="exp-header"><span class="exp-title">Loans Officer & Team Lead (Business Development Focus)</span><span class="exp-date">Jan 2026 – Present</span></div>
+            <div class="exp-company">Omama Finance – Harare, Zimbabwe</div>
+            <ul class="exp-list"><li>Lead client acquisition & loan product promotion: Increased SGB/SME loan portfolio by <strong>35% year-to-date</strong> through strategic community mobilisation, referral drives, and door‑to‑door marketing.</li><li>Conduct full-cycle client interviews, cash flow analysis, and affordability assessments to determine loan eligibility, aligning with BDO responsibilities.</li><li>Drive savings product awareness and cross-selling, raising non‑interest revenue and improving client retention.</li><li>Prepare accurate loan applications, credit memos, and KYC packs – zero audit findings.</li><li>Execute daily portfolio monitoring and repayment follow-up: reduced write-offs by 20%.</li><li>Submit detailed daily/weekly reports tracking loan pipeline, collection rates.</li><li>Mentor & supervise team of 4 loan officers, ensuring quality client service.</li></ul>
+          </div>
+          <div class="exp-item">
+            <div class="exp-header"><span class="exp-title">Loans Officer – Client Growth & Portfolio Management</span><span class="exp-date">Apr 2025 – Dec 2025</span></div>
+            <div class="exp-company">KCI Microfinance – Harare, Zimbabwe</div>
+            <ul class="exp-list"><li>Managed portfolio of <strong>280+ active SGB and SME clients</strong>; grew loan disbursements by <strong>22% within eight months</strong> via targeted business development campaigns.</li><li>Promoted savings products and microinsurance, increasing branch non-interest revenue by 18%.</li><li>Conducted client interviews, business verification, and loan structuring.</li><li>Designed SME marketing campaigns resulting in <strong>40 new clients</strong> in three months.</li><li>Executed early collections, maintained PAR >30 days below 4%.</li><li>Provided financial literacy to clients, increasing satisfaction scores.</li></ul>
+          </div>
+          <div class="exp-item">
+            <div class="exp-header"><span class="exp-title">Credit Intern (Field Support & Loan Processing)</span><span class="exp-date">Aug 2023 – Aug 2024</span></div>
+            <div class="exp-company">KCI Management Consultants (MFI Division) – Rusape, Zimbabwe</div>
+            <ul class="exp-list"><li>Supported loan officers in end‑to‑end loan processing, KYC compliance.</li><li>Performed household affordability assessments, contributing to <strong>12% reduction in early defaults</strong>.</li><li>Prepared loan documentation, repayment schedules, maintained client files.</li><li>Followed up on overdue repayments, reduced portfolio at risk (PAR>30 days) by 15%.</li><li>Provided frontline client support, resolved queries, improved client experience.</li><li>Trained new interns on credit processes and compliance.</li></ul>
+          </div>
+        </div>
+        <div class="section">
+          <div class="section-title">Education & Certifications</div>
+          <div class="education-block"><div class="edu-title">Diploma in Financial Engineering</div><div style="font-size: 0.85rem;">Telone Centre for Learning – Certificate attached</div><div style="font-size: 0.8rem;">Specialisation: Credit Risk Management, Microfinance Ops, Financial Modelling.</div></div>
+          <div class="education-block"><div class="edu-title">High School Certificate</div><div>St Luke Jemedza High School | Prefect & Vice-Captain Soccer Team</div></div>
+          <div class="education-block"><div class="edu-title">Ongoing Professional Development</div><div>Pursuing CFA Level 1 | Digital lending & client protection certification</div></div>
+        </div>
+        <div class="section">
+          <div class="section-title">Key Achievements – BDO Alignment</div>
+          <ul class="exp-list"><li><strong>Client Mobilization:</strong> Acquired 40+ new SME clients; boosted loan book by 35%.</li><li><strong>Savings promotion:</strong> Cross-sold insurance/savings, +18% revenue.</li><li><strong>Loan Assessments:</strong> Processed 300+ applications, <2% early defaults.</li><li><strong>Repayment follow-up:</strong> Reduced write-offs by 20%, PAR by 15%.</li><li><strong>Reporting & Compliance:</strong> Daily reports, zero audit findings.</li></ul>
+        </div>
+        <div class="section">
+          <div class="section-title">Professional References</div>
+          <div class="references-grid">
+            <div class="ref-card"><i class="fas fa-user-circle"></i> <strong>Mr. Peter Phiri</strong><br>Risk & Credit Analyst, Omama Finance<br>+263 784 140 899</div>
+            <div class="ref-card"><i class="fas fa-user-circle"></i> <strong>Mr. Regis Mfundisi</strong><br>Branch Head – KCI Management<br>+263 774 009 970</div>
+            <div class="ref-card"><i class="fas fa-user-circle"></i> <strong>Mr. Talent Mudzimirema</strong><br>Human Resources Officer, KCI<br>+263 782 226 506</div>
+            <div class="ref-card"><i class="fas fa-user-circle"></i> <strong>Mr. Tawanda Mapuranga</strong><br>Telone Centre for Learning<br>+263 772 364 627</div>
+          </div>
+        </div>
+        <div style="background: #f5fcf9; border-radius: 20px; padding: 12px 16px; margin-top: 12px;"><p style="font-size: 0.75rem;"><i class="fas fa-gavel"></i> <strong>Zimbabwean citizen | Clean criminal record | Strong ethical standards | Ability to work under pressure</strong></p><p style="font-size: 0.75rem;"><i class="fas fa-map-marked-alt"></i> Willing to travel daily within assigned region, conduct field visits.</p></div>
+      </div>
+    </div>
+    <div class="footer-note"><i class="fas fa-file-pdf"></i> Margaret Muvhundusi – Worldwide CV | Trainee Business Development Officer | Available globally | margaretmuvhundusi@gmail.com</div>
+  </div>
+
+  <!-- Hire section with direct links -->
+  <div class="hire-section">
+    <div><strong><i class="fas fa-handshake"></i> Hire Margaret Muvhundusi</strong> – Ready to drive business development & client growth</div>
+    <div class="hire-links">
+      <a href="mailto:margaretmuvhundusi@gmail.com?subject=Hiring%20Opportunity%20-%20Margaret%20Muvhundusi"><i class="fas fa-envelope"></i> Email</a>
+      <a href="https://wa.me/26378140899?text=Hello%20Margaret%2C%20I%20viewed%20your%20Worldwide%20CV%20and%20would%20like%20to%20discuss%20a%20BDO%20role." target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a href="tel:+26378140899"><i class="fas fa-phone-alt"></i> Call</a>
+    </div>
+  </div>
+
+  <!-- Comment & Like section (social interaction) -->
+  <div class="comment-section">
+    <div class="comment-title"><i class="far fa-comment-dots"></i> Leave a comment or feedback</div>
+    <div class="comment-input-area">
+      <input type="text" id="commentName" placeholder="Your name (optional)" style="flex:0.8;">
+      <input type="text" id="commentText" placeholder="Write your comment...">
+      <button id="postCommentBtn"><i class="fas fa-paper-plane"></i> Post</button>
+    </div>
+    <div id="commentList" class="comment-list">
+      <div class="single-comment"><strong>🌍 Recruiter Kenya:</strong> Exceptional microfinance profile! Would love to connect.</div>
+      <div class="single-comment"><strong>🇿🇦 SME Finance:</strong> Impressive portfolio growth numbers. Best of luck!</div>
+    </div>
+  </div>
+
+  <div class="global-footer">
+    <i class="fas fa-code"></i> Worldwide CV made by <strong>Peter Phiri</strong> (Risk & Credit Analyst) | <i class="fas fa-star"></i> If you want a typical CV get in touch with <strong>OLYTECH</strong> – <a href="#" style="color:#0b5e5c;">contact@olytech.com</a> (demo) <br>
+    © 2026 Margaret Muvhundusi – Open to international microfinance & BDO opportunities
+  </div>
+</div>
+
+<script>
+  // Like counter (store in localStorage)
+  let likeCount = localStorage.getItem('margaretLikes') ? parseInt(localStorage.getItem('margaretLikes')) : 187;
+  const likeSpan = document.getElementById('likeCount');
+  const likeBtn = document.getElementById('likeButton');
+  
+  function updateLikeUI() {
+    likeSpan.innerText = likeCount;
+    localStorage.setItem('margaretLikes', likeCount);
+  }
+  updateLikeUI();
+  
+  likeBtn.addEventListener('click', () => {
+    likeCount++;
+    updateLikeUI();
+    likeBtn.classList.add('btn-primary');
+    setTimeout(() => likeBtn.classList.remove('btn-primary'), 200);
+  });
+
+  // Comment functionality
+  const commentList = document.getElementById('commentList');
+  const postBtn = document.getElementById('postCommentBtn');
+  const commentNameInput = document.getElementById('commentName');
+  const commentTextInput = document.getElementById('commentText');
+  
+  function addComment(name, text) {
+    if (!text.trim()) return;
+    const commentDiv = document.createElement('div');
+    commentDiv.className = 'single-comment';
+    const displayName = name.trim() ? name.trim() : 'Anonymous';
+    commentDiv.innerHTML = `<strong>${escapeHtml(displayName)}:</strong> ${escapeHtml(text)}`;
+    commentList.prepend(commentDiv);
+    // limit stored comments? simple: keep in memory but also localStorage for demo
+    saveCommentsToLocal();
+  }
+  
+  function escapeHtml(str) {
+    return str.replace(/[&<>]/g, function(m) {
+      if(m === '&') return '&amp;';
+      if(m === '<') return '&lt;';
+      if(m === '>') return '&gt;';
+      return m;
+    }).replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, function(c) {
+      return c;
+    });
+  }
+  
+  function saveCommentsToLocal() {
+    let comments = [];
+    document.querySelectorAll('#commentList .single-comment').forEach(el => {
+      comments.push(el.innerHTML);
+    });
+    localStorage.setItem('margaretComments', JSON.stringify(comments));
+  }
+  
+  function loadCommentsFromLocal() {
+    const stored = localStorage.getItem('margaretComments');
+    if(stored) {
+      const comments = JSON.parse(stored);
+      commentList.innerHTML = '';
+      comments.forEach(html => {
+        const div = document.createElement('div');
+        div.className = 'single-comment';
+        div.innerHTML = html;
+        commentList.appendChild(div);
+      });
+    }
+  }
+  
+  postBtn.addEventListener('click', () => {
+    const name = commentNameInput.value;
+    const text = commentTextInput.value;
+    if(text.trim() === "") return;
+    addComment(name, text);
+    commentTextInput.value = '';
+    commentNameInput.value = '';
+  });
+  
+  loadCommentsFromLocal();
+  
+  // Download PDF using browser print (optimized for PDF)
+  const downloadBtn = document.getElementById('downloadPDFBtn');
+  downloadBtn.addEventListener('click', () => {
+    window.print();
+  });
+  
+</script>
+</body>
+</html>
